@@ -1,0 +1,39 @@
+{
+  "declensions": {
+    "forte": {
+      "accusatif": {
+        "masculin": "en",
+        "feminin": "e",
+        "neutre": "es",
+        "pluriel": "e"
+      }
+    },
+    "faible": {
+      "accusatif": {
+        "masculin": "en",
+        "feminin": "e",
+        "neutre": "e",
+        "pluriel": "en"
+      }
+    },
+    "moyenne": {
+      "accusatif": {
+        "masculin": "en",
+        "feminin": "e",
+        "neutre": "es",
+        "pluriel": "en"
+      }
+    }
+  },
+  "determiners": {
+    "definite": ["der", "die", "das", "den", "dem"],
+    "indefinite": ["ein", "eine", "einen", "einem"],
+    "none": null
+  },
+  "adjectives": ["gut", "schön", "klein"],
+  "nouns": [
+    { "word": "Hund", "gender": "masculin" },
+    { "word": "Frau", "gender": "feminin" },
+    { "word": "Kind", "gender": "neutre" }
+  ]
+}
