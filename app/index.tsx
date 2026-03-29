@@ -46,7 +46,7 @@ export default function Home() {
         Apprends les déclinaisons en Allemand facilement.
       </Text>
 
-      {/* Carte */}
+      
       <View
         style={{
           backgroundColor: "#fff",
@@ -64,7 +64,7 @@ export default function Home() {
         </Text>
 
         <Pressable
-          onPress={() => router.push("/exercise")}
+          onPress={() => router.navigate("/exercise")}
           style={{
             backgroundColor: "#6c8cff",
             padding: 15,
