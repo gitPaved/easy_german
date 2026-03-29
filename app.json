@@ -44,8 +44,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "04c2b349-9701-4ef2-a28c-7024f914e493"
+        "projectId": "051405c7-5515-4cbe-98e6-77f16f9e9356"
       }
-    }
+    },
+    "owner": "pavedexpo"
   }
 }
